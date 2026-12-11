@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "694368527974",
+    "project_id": "studdy-buddy1",
+    "storage_bucket": "studdy-buddy1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:694368527974:android:7957b62d8debba46022fa7",
+        "android_client_info": {
+          "package_name": "com.example.studybuddy_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoZIsFHqKJgYiNH_n-3BuVfsNvKvWpkA8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
